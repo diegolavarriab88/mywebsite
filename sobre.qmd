@@ -4,10 +4,14 @@ title: "Sobre"
 
 YOUR LONGER BIO GOES HERE: training, current position, research interests.
 
-## Education
+## Educación
 
-- **YEAR**: Degree, Institution
+- **07/2026 hasta la actualidad**: Especialización en Hematología y Oncología Médica. UTHSCSA, Texas. EE. UU.
 
-## Experience
+- **07/2023 - 06/2026**: Residencia en Medicina Interna, TTUHSC, Texas. EE. UU.
+- **03/2018 – 02/2020**: Especialización en Hematología, Universidad Federal de Sao Paulo, Brasil
+- **03/2016 – 02/2018**: Residencia en Medicina Interna, Hospital do Servidor Público Estadual de Sao Paulo, Brasil
+
+## Experiencia
 
 - **YEAR–present**: Position, Institution
