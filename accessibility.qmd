@@ -1,0 +1,5 @@
+---
+title: "Accessibility"
+---
+
+This site aims to be accessible to everyone. If something doesn't work for you, please [contact me](mailto:YOUR-EMAIL).

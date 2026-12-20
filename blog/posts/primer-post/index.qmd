@@ -1,0 +1,8 @@
+---
+title: "Hello, world"
+date: 2026-12-20
+description: "A first post to test the blog."
+categories: [news]
+---
+
+This is a test post. Replace it with your first real post, or delete this folder.

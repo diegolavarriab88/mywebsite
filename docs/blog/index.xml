@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Diego Olavarria Bernal</title>
+<link>https://lymphoid.org/blog/</link>
+<atom:link href="https://lymphoid.org/blog/index.xml" rel="self" type="application/rss+xml"/>
+<description></description>
+<generator>quarto-1.11.9</generator>
+<lastBuildDate>Sun, 20 Dec 2026 06:00:00 GMT</lastBuildDate>
+<item>
+  <title>Hello, world</title>
+  <link>https://lymphoid.org/blog/posts/primer-post/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>This is a test post. Replace it with your first real post, or delete this folder.</p>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>news</category>
+  <guid>https://lymphoid.org/blog/posts/primer-post/</guid>
+  <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
+</item>
+</channel>
+</rss>

@@ -7,5 +7,20 @@
   },
   "about.qmd": {
     "about.html": "788d9073"
+  },
+  "sobre.qmd": {
+    "sobre.html": "2899378b"
+  },
+  "blog/posts/primer-post/index.qmd": {
+    "index.html": "88c9bc71"
+  },
+  "blog/index.qmd": {
+    "index.html": "0ded2057"
+  },
+  "license.qmd": {
+    "license.html": "ca459d01"
+  },
+  "accessibility.qmd": {
+    "accessibility.html": "0d7d76c0"
   }
 }

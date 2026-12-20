@@ -1,0 +1,33 @@
+/*-- scss:defaults --*/
+// Colors: replace these hex codes later
+$primary: #1B3A4B;      // links, icons, highlights
+$body-bg: #FFFFFF;      // page background
+$body-color: #1F2933;   // main text
+$navbar-bg: $body-bg;
+$navbar-fg: $body-color;
+$footer-bg: $body-bg;
+
+/*-- scss:rules --*/
+.navbar { border-bottom: 1px solid rgba(0, 0, 0, 0.06); }
+
+.home { align-items: center; margin-top: 4rem; margin-bottom: 4rem; }
+.home-name {
+  display: block;
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.1;
+  color: $body-color;
+  margin-bottom: 0.5rem;
+}
+.home-subtitle { display: block; font-size: 1.25rem; opacity: 0.75; margin-bottom: 1.25rem; }
+.home-icons { margin-bottom: 1.25rem; }
+.home-icons a { font-size: 1.75rem; margin-right: 1rem; text-decoration: none; }
+.home-more { font-weight: 600; text-decoration: none; }
+.home-image img { width: 100%; height: auto; }
+
+.nav-footer a { text-decoration: none; margin: 0 0.4rem; font-size: 1.1rem; }
+
+@media (max-width: 767px) {
+  .home { margin-top: 2rem; }
+  .home-name { font-size: 2.2rem; }
+}

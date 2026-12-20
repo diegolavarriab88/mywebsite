@@ -1,0 +1,13 @@
+---
+title: "Sobre"
+---
+
+YOUR LONGER BIO GOES HERE: training, current position, research interests.
+
+## Education
+
+- **YEAR**: Degree, Institution
+
+## Experience
+
+- **YEAR–present**: Position, Institution

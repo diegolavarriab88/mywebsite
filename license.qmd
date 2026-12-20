@@ -1,0 +1,5 @@
+---
+title: "License"
+---
+
+Content on this site is © 2026 Diego Olavarria Bernal unless stated otherwise.
