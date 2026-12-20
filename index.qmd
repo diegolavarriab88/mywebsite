@@ -7,7 +7,7 @@ page-layout: full
 :::: {.g-col-12 .g-col-md-7 .home-text}
 [Diego Olavarria Bernal, MD]{.home-name}
 
-[YOUR ONE-LINE TITLE · UT Health San Antonio]{.home-subtitle}
+**Hematology and Medical Oncology Fellow ·** UT Health Science Center San Antonio
 
 ::: home-icons
 [<i class="bi bi-linkedin"></i>](https://www.linkedin.com/in/diegoolavarriabernal/){aria-label="LinkedIn"} [<i class="ai ai-orcid"></i>](https://orcid.org/0009-0005-6128-9017){aria-label="ORCID"} [<i class="ai ai-google-scholar"></i>](https://scholar.google.com/citations?user=YOUR-ID){aria-label="Google Scholar"}
