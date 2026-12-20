@@ -1,6 +1,12 @@
 /*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap');
+
+$headings-font-family: "Montserrat", sans-serif;
+$headings-font-weight: 700;
+$headings-color: #172E4E;   // #172E4E
+
 // Colors: replace these hex codes later
-$primary: #1B3A4B;      // links, icons, highlights
+$primary: #172E4E;      // links, icons, highlights
 $body-bg: #D0C7B8;      // page background
 $body-color: #1F2933;   // main text
 $navbar-bg: $body-bg;
@@ -13,6 +19,7 @@ $footer-bg: $body-bg;
 .home { align-items: center; margin-top: 4rem; margin-bottom: 4rem; }
 .home-name {
   display: block;
+  font-family: "Montserrat", sans-serif;
   font-size: 3rem;
   font-weight: 800;
   line-height: 1.1;
