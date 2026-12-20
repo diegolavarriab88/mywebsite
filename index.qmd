@@ -10,7 +10,8 @@ page-layout: full
 **Hematology and Medical Oncology Fellow ·** UT Health Science Center San Antonio
 
 ::: home-icons
-[<i class="bi bi-linkedin"></i>](https://www.linkedin.com/in/diegoolavarriabernal/){aria-label="LinkedIn"} [<i class="ai ai-orcid"></i>](https://orcid.org/0009-0005-6128-9017){aria-label="ORCID"} [<i class="ai ai-google-scholar"></i>](https://scholar.google.com/citations?user=YOUR-ID){aria-label="Google Scholar"}
+[<i class="bi bi-linkedin"></i>](https://www.linkedin.com/in/diegoolavarriabernal/){aria-label="LinkedIn"} [<i class="ai ai-orcid"></i>](https://orcid.org/0009-0005-6128-9017){aria-label="ORCID"} [<i class="ai ai-google-scholar"></i>](https://scholar.google.com/citations?user=YOUR-ID){aria-label="Google Scholar"}[<i class="bi bi-youtube"></i>](https://https://www.youtube.com/@Diegolavarriab){aria-label="YouTube"}
+
 :::
 
 Nací y crecí en Perú, donde me gradué de médico a los 23 años. Posteriormente, me trasladé a Brasil para especializarme en Medicina Interna y Hematología. Mi interés por el trasplante de médula ósea y las terapias celulares me llevó a continuar mi formación en Estados Unidos, buscando integrar la práctica clínica, la investigación y la docencia. La resiliencia y la pasión por la medicina han sido los pilares de este camino.
