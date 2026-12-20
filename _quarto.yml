@@ -9,7 +9,7 @@ website:
   site-url: https://lymphoid.org
   back-to-top-navigation: true
   navbar:
-    logo: images/SÍMBOLO branco.png
+    logo: images/simbolo_branco.png
     logo-alt: "Lymphoid.org logo"
     right:
       - text: Inicio
