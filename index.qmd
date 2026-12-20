@@ -1,11 +1,11 @@
 ---
-pagetitle: "Diego Olavarria Bernal"
+pagetitle: "Diego Olavarría Bernal"
 page-layout: full
 ---
 
 :::::: {.grid .home}
 :::: {.g-col-12 .g-col-md-7 .home-text}
-[Diego Olavarria Bernal, MD]{.home-name}
+[Diego Olavarría Bernal, MD]{.home-name}
 
 **Hematology and Medical Oncology Fellow ·** UT Health Science Center San Antonio
 

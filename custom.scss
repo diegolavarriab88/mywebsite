@@ -38,3 +38,8 @@ $footer-bg: $body-bg;
   .home { margin-top: 2rem; }
   .home-name { font-size: 2.2rem; }
 }
+.navbar-title {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 400;
+}
