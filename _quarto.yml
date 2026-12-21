@@ -1,8 +1,11 @@
+
 project:
   type: website
   output-dir: docs
   resources:
     - CNAME
+    
+lang: es
 
 website:
   title: "Diego Olavarría Bernal"
