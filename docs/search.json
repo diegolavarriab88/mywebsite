@@ -1,24 +1,31 @@
 [
   {
-    "objectID": "accessibility.html",
-    "href": "accessibility.html",
-    "title": "Accessibility",
+    "objectID": "license.html",
+    "href": "license.html",
+    "title": "License",
     "section": "",
-    "text": "This site aims to be accessible to everyone. If something doesn’t work for you, please contact me.\n\n\n\n Volver arriba"
+    "text": "Content on this site is © 2026 Diego Olavarria Bernal unless stated otherwise.\n\n\n\n Volver arriba"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "blog/index.html",
+    "href": "blog/index.html",
+    "title": "Blog",
+    "section": "",
+    "text": "Hello, world\n\n\n\nnews\n\n\n\n\nA first post to test the blog.\n\n\n\n\n\n\n20 dic 2026\n\n\n\n\n\nNo hay resultados\n Volver arriba"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Diego Olavarría Bernal",
+    "section": "",
+    "text": "Diego Olavarría Bernal, MD\nHematology and Medical Oncology Fellow · UT Health Science Center San Antonio\n\n  \n\nNací y crecí en Perú, donde me gradué de médico a los 23 años. Mi interés por la medicina me llevó a Brasil, donde me especialicé en Medicina Interna y Hematología, y posteriormente a Estados Unidos, con el objetivo de profundizar mi formación en hematología y terapias celulares, integrando la práctica clínica, la investigación y la docencia.\nEste sitio nace de mi pasión por la hematología y del deseo de compartir conocimientos sobre los linfomas y otras enfermedades linfoproliferativas. Su propósito es profundizar en estos temas, explicar conceptos complejos de manera accesible y establecer puentes entre quienes desean conocer mejor el mundo de la hematología.\nLa idea es construir un espacio de aprendizaje y divulgación que facilite la comprensión de estas enfermedades a pacientes, familiares, estudiantes y médicos, acercándolos a los avances científicos y a las nuevas alternativas terapéuticas.\nCreo firmemente que compartir el conocimiento es también una forma de cuidar.\nMás sobre mí →\n\n\n\n\n\n\n\n\n\n\n\n\n Volver arriba"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
     "section": "",
     "text": "Volver arriba"
-  },
-  {
-    "objectID": "blog/posts/primer-post/index.html",
-    "href": "blog/posts/primer-post/index.html",
-    "title": "Hello, world",
-    "section": "",
-    "text": "This is a test post. Replace it with your first real post, or delete this folder.\n\n\n\n Volver arriba"
   },
   {
     "objectID": "sobre.html",
@@ -49,31 +56,17 @@
     "text": "Experiencia\n\n04/2025 – 05/2025: Rotación observacional en el Departamento de Linfoma. MD Anderson Cancer Center. Houston, EE. UU.\n07/2022 – 08/2022: Rotación observacional en el Sylvester Comprehensive Cancer Center de la Universidad de Miami. Miami, EE. UU.\n10/2021 – 05/2023: Médico hematologista. Hospital Salvalus, Grupo Notre Dame Intermédica. São Paulo, Brasil.\n01/2020 – 01/2020: Rotación observacional en la Unidad de Trasplante de Médula Ósea. Memorial Sloan Kettering Cancer Center. Nueva York, EE. UU.\n10/2019 – 10/2019: Rotación observacional en la Unidad de Trasplante de Médula Ósea. Hospital Sírio-Libanês. São Paulo, Brasil.\n07/2018 – 12/2018: Médico asistente del Servicio de Emergencias. Hospital Municipal Dr. Arthur Ribeiro de Saboya. São Paulo, Brasil.\n12/2017 – 05/2023: Médico especialista en Medicina Interna. Hospital de Clínicas Municipal José de Alencar. São Bernardo do Campo, Brasil.\n03/2017 – 03/2017: Rotación observacional en la Unidad de Cuidados Intensivos de Medicina Interna. Universidad de São Paulo. São Paulo, Brasil.\n02/2015 – 02/2016: Médico de Atención Primaria. Ministerio de Salud de Brasil. Tefé, Brasil.\n05/2013 – 07/2013: Médico del Servicio de Emergencias. Hospital de la Policía Nacional del Perú. Trujillo, Perú.\n05/2012 – 05/2013: Servicio Rural y Urbano Marginal de Salud (SERUMS). Hospital de la Policía Nacional del Perú. Chocope, Perú."
   },
   {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "Research",
+    "objectID": "blog/posts/primer-post/index.html",
+    "href": "blog/posts/primer-post/index.html",
+    "title": "Hello, world",
+    "section": "",
+    "text": "This is a test post. Replace it with your first real post, or delete this folder.\n\n\n\n Volver arriba"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
     "section": "",
     "text": "Volver arriba"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Diego Olavarría Bernal",
-    "section": "",
-    "text": "Diego Olavarría Bernal, MD\nHematology and Medical Oncology Fellow · UT Health Science Center San Antonio\n\n  \n\nNací y crecí en Perú, donde me gradué de médico a los 23 años. Mi interés por la medicina me llevó a Brasil, donde me especialicé en Medicina Interna y Hematología, y posteriormente a Estados Unidos, con el objetivo de profundizar mi formación en hematología y terapias celulares, integrando la práctica clínica, la investigación y la docencia.\nEste sitio nace de mi pasión por la hematología y del deseo de compartir conocimientos sobre los linfomas y otras enfermedades linfoproliferativas. Su propósito es profundizar en estos temas, explicar conceptos complejos de manera accesible y establecer puentes entre quienes desean conocer mejor el mundo de la hematología.\nLa idea es construir un espacio de aprendizaje y divulgación que facilite la comprensión de estas enfermedades a pacientes, familiares, estudiantes y médicos, acercándolos a los avances científicos y a las nuevas alternativas terapéuticas.\nCreo firmemente que compartir el conocimiento es también una forma de cuidar.\nMás sobre mí →\n\n\n\n\n\n\n\n\n\n\n\n\n Volver arriba"
-  },
-  {
-    "objectID": "blog/index.html",
-    "href": "blog/index.html",
-    "title": "Blog",
-    "section": "",
-    "text": "Hello, world\n\n\n\nnews\n\n\n\n\nA first post to test the blog.\n\n\n\n\n\n\n20 dic 2026\n\n\n\n\n\nNo hay resultados\n Volver arriba"
-  },
-  {
-    "objectID": "license.html",
-    "href": "license.html",
-    "title": "License",
-    "section": "",
-    "text": "Content on this site is © 2026 Diego Olavarria Bernal unless stated otherwise.\n\n\n\n Volver arriba"
   }
 ]
