@@ -2,7 +2,7 @@
 title: "Sobre"
 ---
 
-YOUR LONGER BIO GOES HERE: training, current position, research interests.
+
 
 ## Educación
 
