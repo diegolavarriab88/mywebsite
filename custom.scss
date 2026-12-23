@@ -47,3 +47,8 @@ $footer-bg: $body-bg;
   text-align: justify;
   hyphens: auto;
 }
+
+.navbar-nav .nav-link,
+.navbar-nav .nav-link .menu-text {
+  font-size: 1.25rem;
+}
