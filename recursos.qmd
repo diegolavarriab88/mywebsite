@@ -10,9 +10,12 @@ Recursos recomendados sobre linfomas y hematología.
 
 ## Libros recomendados
 
+- **Lauren Pecorino** *Molecular Biology of Cancer: Mechanisms, Targets, and Therapeutics.* Oxford University Press, 2026.
 - **Siddhartha Mukherjee** *The Emperor of All Maladies: A Biography of Cancer.* Scribner,  2025.
 - **Nathan Vardi** *For Blood and Money: Billionaires, Biotech, and the Quest for a Blockbuster Drug.* W. W. Norton & Company, 2024.
 - **Siddhartha Mukherjee** *The Song of the Cell: An Exploration of Medicine and the New Human.* Scribner,  2023.
+- **Howard Markel** *The Secret of Life: Rosalind Franklin, James Watson, Francis Crick, and the Discovery of DNA's Double Helix.* W. W. Norton & Company,2021.
+- **Jamie Metzl** *Hacking Darwin: Genetic Engineering and the Future of Humanity.* Sourcebooks, 2020.
 - **Charles Graeber** *The Breakthrough: Immunotherapy and the Race to Cure Cancer.* Twelve, 2018.
 - **Sue Armstron** *p53: The Gene that Cracked the Cancer Code.* Bloomsbury Sigma, 2016.
 - **Catherine Brady** *Elizabeth Blackburn and the Story of Telomeres: Deciphering the Ends of DNA.* MIT Press, 2009.
