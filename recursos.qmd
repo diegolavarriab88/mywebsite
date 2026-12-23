@@ -6,12 +6,17 @@ Recursos recomendados sobre linfomas y hematología.
 
 ## Artículos de referencia
 
-- **Autor et al. (Año).** *Título del artículo.* Revista. [Enlace](https://doi.org/...)
 - [Who needs more, who needs less? Risk-adapted front line care in classic Hodgkin lymphoma](https://doi.org/10.1182/hematology.2026000826)
 
 ## Libros recomendados
 
-- **Autor.** *Título del libro.* Editorial, Año.
+- **Siddhartha Mukherjee** *The Emperor of All Maladies: A Biography of Cancer.* Scribner,  2025.
+- **Nathan Vardi** *For Blood and Money: Billionaires, Biotech, and the Quest for a Blockbuster Drug.* W. W. Norton & Company, 2024.
+- **Siddhartha Mukherjee** *The Song of the Cell: An Exploration of Medicine and the New Human.* Scribner,  2023.
+- **Charles Graeber** *The Breakthrough: Immunotherapy and the Race to Cure Cancer.* Twelve, 2018.
+- **Sue Armstron** *p53: The Gene that Cracked the Cancer Code.* Bloomsbury Sigma, 2016.
+- **Catherine Brady** *Elizabeth Blackburn and the Story of Telomeres: Deciphering the Ends of DNA.* MIT Press, 2009.
+
 
 ## Otros recursos
 
