@@ -7,7 +7,7 @@ Recursos recomendados sobre linfomas y hematología.
 ## Artículos de referencia
 
 - **Autor et al. (Año).** *Título del artículo.* Revista. [Enlace](https://doi.org/...)
-- [Who needs more, who needs less? Risk-adapted front line care in classic Hodgkin lymphoma](2026_Who needs more, who needs less? Risk-adapted front line care in classic Hodgkin lymphoma.pdf)
+- [Who needs more, who needs less? Risk-adapted front line care in classic Hodgkin lymphoma](hodgkin-riesgo-2026.pdf)
 
 ## Libros recomendados
 
