@@ -1,0 +1,20 @@
+---
+title: "Recursos"
+---
+
+Recursos recomendados sobre linfomas y hematología.
+
+## Artículos de referencia
+
+- **Autor et al. (Año).** *Título del artículo.* Revista. [Enlace](https://doi.org/...)
+- [Who needs more, who needs less? Risk-adapted front line care in classic Hodgkin lymphoma](2026_Who needs more, who needs less? Risk-adapted front line care in classic Hodgkin lymphoma.pdf)
+
+## Libros recomendados
+
+- **Autor.** *Título del libro.* Editorial, Año.
+
+## Otros recursos
+
+- [American Society of Hematology](https://www.hematology.org): Link de la Sociedad Americana de Hematologia.
+- [European Hematology Association](https://ehaweb.org): Link de la Asociación Europea de Hematologia.
+- [Associação Brasileira de Hematologia, Hemoterapia e Terapia Celular](https://www.abhhoficial.com.br): Link de la Asociación Brasilera de Hematologia y Hemoterapia. 

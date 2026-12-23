@@ -17,10 +17,13 @@ website:
     right:
       - text: Inicio
         href: index.qmd
-      - text: Blog
-        href: blog/index.qmd
       - text: Sobre
         href: sobre.qmd
+      - text: Artículos
+        href: blog/index.qmd
+      - text: Recursos
+        href: recursos.qmd
+      
   page-footer:
     left: "© 2026 Diego Olavarría Bernal ∙ Made with [Quarto](https://quarto.org)"
     center: >
