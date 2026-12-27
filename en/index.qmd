@@ -32,7 +32,7 @@ I firmly believe that sharing knowledge is also a way of caring.
 :::
 
 ::: {.g-col-12 .g-col-md-5 .home-image}
-![](../images/hero.png){fig-alt="Describe your image here"}
+![](../PHOTO-karina.jpg){fig-alt="Describe your image here"}
 :::
 
 :::
