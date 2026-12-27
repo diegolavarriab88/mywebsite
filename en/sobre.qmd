@@ -1,0 +1,13 @@
+---
+title: "About"
+lang: en
+---
+
+YOUR LONGER BIO IN ENGLISH.
+
+## Education
+
+- **07/2026 – present**: Fellowship in Hematology and Medical Oncology, UTHSCSA, Texas, USA.
+- **07/2023 – 06/2026**: Internal Medicine Residency, TTUHSC, Texas, USA.
+- **03/2018 – 02/2020**: Hematology Specialization, Federal University of São Paulo, Brazil.
+- **03/2016 – 02/2018**: Internal Medicine Residency, Hospital do Servidor Público Estadual de São Paulo, Brazil.

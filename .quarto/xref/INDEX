@@ -31,5 +31,14 @@
   },
   "recursos.qmd": {
     "recursos.html": "0febd0ed"
+  },
+  "en/sobre.qmd": {
+    "sobre.html": "5ebaad39"
+  },
+  "en/recursos.qmd": {
+    "recursos.html": "61f2176c"
+  },
+  "en/index.qmd": {
+    "index.html": "ab658ddb"
   }
 }

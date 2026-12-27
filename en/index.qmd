@@ -1,0 +1,38 @@
+---
+pagetitle: "Diego Olavarría Bernal"
+page-layout: full
+lang: en
+---
+
+::: {.grid .home}
+
+::: {.g-col-12 .g-col-md-7 .home-text}
+
+[Diego Olavarría Bernal, MD]{.home-name}
+
+**Hematology and Medical Oncology Fellow ·** UT Health Science Center San Antonio
+
+::: {.home-icons}
+[<i class="bi bi-linkedin"></i>](https://www.linkedin.com/in/diegoolavarriabernal/){aria-label="LinkedIn"}
+[<i class="ai ai-orcid"></i>](https://orcid.org/0009-0005-6128-9017){aria-label="ORCID"}
+[<i class="ai ai-google-scholar"></i>](https://scholar.google.com/citations?user=YOUR-ID){aria-label="Google Scholar"}
+[<i class="bi bi-youtube"></i>](https://www.youtube.com/@Diegolavarriab){aria-label="YouTube"}
+:::
+
+I was born and raised in Peru, where I graduated as a physician at 23. My interest in medicine took me to Brazil, where I trained in Internal Medicine and Hematology, and later to the United States, to deepen my training in hematology, bone marrow transplantation and cellular therapies, bringing together clinical practice, research and teaching.
+
+This site grew out of my passion for hematology and my wish to share knowledge about lymphomas and other lymphoproliferative disorders. Its purpose is to explore these topics in depth, explain complex concepts in an accessible way, and build bridges for anyone who wants to understand the world of hematology better.
+
+The idea is to create a space for learning and outreach that helps patients, families, students and physicians understand these diseases, and brings them closer to scientific advances and new treatment options.
+
+I firmly believe that sharing knowledge is also a way of caring.
+
+[Learn more about me →](sobre.qmd){.home-more}
+
+:::
+
+::: {.g-col-12 .g-col-md-5 .home-image}
+![](../images/hero.png){fig-alt="Describe your image here"}
+:::
+
+:::

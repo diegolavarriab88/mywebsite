@@ -1,35 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://lymphoid.org/license.html</loc>
-    <lastmod>2026-12-20T07:39:49.000Z</lastmod>
+    <loc>https://lymphoid.org/en/index.html</loc>
+    <lastmod>2026-12-27T21:47:11.000Z</lastmod>
   </url>
   <url>
-    <loc>https://lymphoid.org/blog/index.html</loc>
-    <lastmod>2026-12-23T15:33:54.854Z</lastmod>
+    <loc>https://lymphoid.org/en/sobre.html</loc>
+    <lastmod>2026-12-27T21:47:11.000Z</lastmod>
   </url>
   <url>
-    <loc>https://lymphoid.org/index.html</loc>
-    <lastmod>2026-12-23T15:49:02.268Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lymphoid.org/sobre.html</loc>
-    <lastmod>2026-12-23T21:55:20.500Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lymphoid.org/research.html</loc>
-    <lastmod>2026-12-20T14:42:28.656Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lymphoid.org/recursos.html</loc>
-    <lastmod>2026-12-23T21:50:58.041Z</lastmod>
+    <loc>https://lymphoid.org/about.html</loc>
+    <lastmod>2026-12-20T14:42:28.611Z</lastmod>
   </url>
   <url>
     <loc>https://lymphoid.org/blog/posts/primer-post/index.html</loc>
     <lastmod>2026-12-20T07:39:49.000Z</lastmod>
   </url>
   <url>
-    <loc>https://lymphoid.org/about.html</loc>
-    <lastmod>2026-12-20T14:42:28.611Z</lastmod>
+    <loc>https://lymphoid.org/recursos.html</loc>
+    <lastmod>2026-12-23T21:50:58.041Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lymphoid.org/research.html</loc>
+    <lastmod>2026-12-20T14:42:28.656Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lymphoid.org/sobre.html</loc>
+    <lastmod>2026-12-23T21:55:20.500Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lymphoid.org/index.html</loc>
+    <lastmod>2026-12-23T15:49:02.268Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lymphoid.org/blog/index.html</loc>
+    <lastmod>2026-12-23T15:33:54.854Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lymphoid.org/license.html</loc>
+    <lastmod>2026-12-20T07:39:49.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lymphoid.org/en/recursos.html</loc>
+    <lastmod>2026-12-27T21:47:11.000Z</lastmod>
   </url>
 </urlset>

@@ -1,0 +1,20 @@
+---
+title: "Resources"
+lang: en
+---
+
+Recommended resources on lymphoma and hematology.
+
+## Reference articles
+
+- [Who needs more, who needs less? Risk-adapted front line care in classic Hodgkin lymphoma](https://doi.org/10.1182/hematology.2026000826)
+
+## Recommended books
+
+- **Author.** *Book title.* Publisher, Year.
+
+## Other resources
+
+- [American Society of Hematology](https://www.hematology.org): American Society of Hematology.
+- [European Hematology Association](https://ehaweb.org): European Hematology Association.
+- [Associação Brasileira de Hematologia, Hemoterapia e Terapia Celular](https://www.abhhoficial.com.br): Brazilian Association of Hematology and Hemotherapy.

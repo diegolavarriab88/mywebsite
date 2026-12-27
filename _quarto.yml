@@ -16,6 +16,8 @@ website:
     logo: images/logo_colorido_sin_letras.png
     logo-alt: "Lymphoid.org logo"
     right:
+      - text: EN
+        href: en/index.qmd
       - text: Inicio
         href: index.qmd
       - text: Sobre
@@ -24,6 +26,12 @@ website:
         href: blog/index.qmd
       - text: Recursos
         href: recursos.qmd
+      - text: Home
+        href: en/index.qmd
+      - text: About
+        href: en/sobre.qmd
+      - text: Resources
+        href: en/recursos.qmd
       
   page-footer:
     left: "© 2026 Diego Olavarría Bernal ∙ Made with [Quarto](https://quarto.org)"
@@ -41,6 +49,7 @@ format:
   html:
     theme: [cosmo, custom.scss]
     toc: false
+    include-after-body: lang-switch.html
     include-in-header:
       - text: |
           <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">

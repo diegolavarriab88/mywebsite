@@ -102,6 +102,10 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
+    <a class="nav-link" href="./en/index.html"> 
+<span class="menu-text">EN</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./index.html"> 
 <span class="menu-text">Inicio</span></a>
   </li>  
@@ -116,6 +120,18 @@ ul.task-list li input[type="checkbox"] {
   <li class="nav-item">
     <a class="nav-link" href="./recursos.html"> 
 <span class="menu-text">Recursos</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./en/index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./en/sobre.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./en/recursos.html"> 
+<span class="menu-text">Resources</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -157,6 +173,36 @@ ul.task-list li input[type="checkbox"] {
 
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Volver arriba</a></main> <!-- /main -->
+<script>
+(function () {
+  // Pages that exist in both languages (same file name in the main folder and in en/)
+  var shared = ["/", "/index.html", "/sobre.html", "/recursos.html"];
+
+  var path = window.location.pathname;
+  var isEN = path.indexOf("/en/") === 0;
+  var base = isEN ? path.replace(/^\/en/, "") : path;
+
+  document.querySelectorAll(".navbar .nav-link").forEach(function (a) {
+    var li = a.closest("li");
+    var label = a.querySelector(".menu-text") || a;
+    if (label.textContent.trim() === "EN") {
+      // Language button: go to the same page in the other language, or its home
+      var target = shared.indexOf(base) !== -1 ? base : "/";
+      a.setAttribute("href", isEN ? target : "/en" + target);
+      label.textContent = isEN ? "ES" : "EN";
+      a.classList.remove("active");
+      return;
+    }
+    // Show only the menu items for the current language
+    var linkIsEN = new URL(a.href, location.href).pathname.indexOf("/en/") === 0;
+    if (linkIsEN !== isEN) li.style.display = "none";
+  });
+
+  // Logo and name go to the home page of the current language
+  var brand = document.querySelector(".navbar-brand");
+  if (brand && isEN) brand.setAttribute("href", "/en/");
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
