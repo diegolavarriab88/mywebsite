@@ -3,11 +3,29 @@ title: "About"
 lang: en
 ---
 
-YOUR LONGER BIO IN ENGLISH.
-
 ## Education
 
-- **07/2026 – present**: Fellowship in Hematology and Medical Oncology, UTHSCSA, Texas, USA.
-- **07/2023 – 06/2026**: Internal Medicine Residency, TTUHSC, Texas, USA.
-- **03/2018 – 02/2020**: Hematology Specialization, Federal University of São Paulo, Brazil.
-- **03/2016 – 02/2018**: Internal Medicine Residency, Hospital do Servidor Público Estadual de São Paulo, Brazil.
+- **07/2026 – present**: Fellowship in Hematology and Medical Oncology. UTHSCSA, Texas, USA.
+
+- **07/2023 – 06/2026**: Internal Medicine Residency. TTUHSC, Texas, USA.
+
+- **03/2018 – 02/2020**: Hematology Fellowship. UNIFESP, São Paulo, Brazil.
+
+- **03/2016 – 02/2018**: Internal Medicine Residency. IAMSPE, São Paulo, Brazil.
+
+- **2005 – 2011**: Doctor of Medicine. UPAO, Trujillo, Peru.
+
+## Certifications
+
+- **2026**: Internal Medicine. American Board of Internal Medicine.
+- **2023**: Specialist Title in Hematology and Hemotherapy. ABHH, Brazil.
+
+## Experience
+
+- **04/2025 – 05/2025**: Visiting resident, Department of Lymphoma. MD Anderson Cancer Center. Houston, USA.
+- **07/2022 – 08/2022**: Observership, Sylvester Comprehensive Cancer Center, University of Miami. Miami, USA.
+- **10/2021 – 05/2023**: Hematologist. Hospital Salvalus, Grupo Notre Dame Intermédica. São Paulo, Brazil.
+- **01/2020**: Observership, Bone Marrow Transplant Unit. Memorial Sloan Kettering Cancer Center. New York, USA.
+- **10/2019**: Observership, Bone Marrow Transplant Unit. Hospital Sírio-Libanês. São Paulo, Brazil.
+- **07/2018 – 12/2018**: Attending physician, Emergency Department. Hospital Municipal Dr. Arthur Ribeiro de Saboya. São Paulo, Brazil.
+- **12/2017 – 05/2023**: Internal Medicine specialist. Hospital de Clínicas Municipal José de Alencar. São Bernardo do Campo, Brazil.
